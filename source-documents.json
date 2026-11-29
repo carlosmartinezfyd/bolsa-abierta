@@ -1,6 +1,6 @@
 {
   "active_version": "65c33ad61b3f5c73771e20fc2ec73b9f1841dae8f05f9e3965d6a918391a54a3",
-  "checked_at": "2026-11-29T07:39:28.603653+00:00",
+  "checked_at": "2026-11-29T07:39:29.141988+00:00",
   "source_evidence": [
     {
       "content_id": "208095",
@@ -9,9 +9,9 @@
       "kind": "baseline",
       "published_at": "2026-07-22",
       "source_status": "fresh",
-      "attempted_at": "2026-11-29T07:39:26.691726+00:00",
-      "origin_checked_at": "2026-11-29T07:39:28.603653+00:00",
-      "received_at": "2026-11-29T07:39:28.603653+00:00",
+      "attempted_at": "2026-11-29T09:28:59.954206+00:00",
+      "origin_checked_at": "2026-11-29T09:29:06.413990+00:00",
+      "received_at": "2026-11-29T09:29:06.413990+00:00",
       "received_via": "official_download"
     },
     {
@@ -20,10 +20,11 @@
       "source_url": "https://www.carm.es/web/descarga?ARCHIVO=Orden+complementaria+listas+definitivas+de+interinos+26_27+%28COPIA%29.pdf&ALIAS=ARCH&IDCONTENIDO=208249&IDTIPO=60&RASTRO=c%24m75599",
       "kind": "correction",
       "signed_at": "2026-07-28",
-      "source_status": "fresh",
-      "attempted_at": "2026-11-29T07:39:28.603679+00:00",
+      "source_status": "cached",
+      "attempted_at": "2026-11-29T09:29:06.414013+00:00",
       "origin_checked_at": "2026-11-29T07:39:29.141988+00:00",
-      "received_at": "2026-11-29T07:39:29.141988+00:00",
+      "error_code": "time_limit",
+      "received_at": "2026-10-12T22:57:04.383512+00:00",
       "received_via": "official_download"
     },
     {
@@ -33,9 +34,9 @@
       "kind": "correction",
       "signed_at": "2026-08-04",
       "source_status": "fresh",
-      "attempted_at": "2026-11-29T07:39:29.142030+00:00",
-      "origin_checked_at": "2026-11-29T07:39:30.983354+00:00",
-      "received_at": "2026-11-29T07:39:30.983354+00:00",
+      "attempted_at": "2026-11-29T09:29:36.421789+00:00",
+      "origin_checked_at": "2026-11-29T09:30:04.311036+00:00",
+      "received_at": "2026-11-29T09:30:04.311036+00:00",
       "received_via": "official_download"
     },
     {
@@ -45,9 +46,9 @@
       "kind": "maestros_roster",
       "published_at": "2026-07-28",
       "source_status": "fresh",
-      "attempted_at": "2026-11-29T07:39:30.983376+00:00",
-      "origin_checked_at": "2026-11-29T07:39:34.126391+00:00",
-      "received_at": "2026-11-29T07:39:34.126391+00:00",
+      "attempted_at": "2026-11-29T09:30:04.311056+00:00",
+      "origin_checked_at": "2026-11-29T09:30:28.008864+00:00",
+      "received_at": "2026-11-29T09:30:28.008864+00:00",
       "received_via": "official_download"
     },
     {
@@ -56,10 +57,11 @@
       "source_url": "https://www.carm.es/web/descarga?ARCHIVO=C.%20errores%20Definitiva%20cambio%20n%20lista%20%28COPIA%29.pdf&ALIAS=ARCH&IDCONTENIDO=208782&IDTIPO=60&RASTRO=c$m3977,75239,75501",
       "kind": "maestros_correction",
       "published_at": "2026-09-09",
-      "source_status": "fresh",
-      "attempted_at": "2026-11-29T07:39:34.126418+00:00",
+      "source_status": "cached",
+      "attempted_at": "2026-11-29T09:30:28.008885+00:00",
       "origin_checked_at": "2026-11-29T07:39:35.082774+00:00",
-      "received_at": "2026-11-29T07:39:35.082774+00:00",
+      "error_code": "time_limit",
+      "received_at": "2026-10-12T22:57:10.740803+00:00",
       "received_via": "official_download"
     },
     {
@@ -68,10 +70,11 @@
       "source_url": "https://www.carm.es/web/descarga?ALIAS=ARCH&ARCHIVO=ADJCONPLAZASECUNDARIA-210732.pdf&IDCONTENIDO=209126&RASTRO=c77%24m22725%2C22759%2C4254",
       "kind": "award",
       "published_at": "2026-09-24",
-      "source_status": "fresh",
-      "attempted_at": "2026-11-29T07:39:35.082797+00:00",
+      "source_status": "cached",
+      "attempted_at": "2026-11-29T09:30:58.016291+00:00",
       "origin_checked_at": "2026-11-29T07:39:37.283468+00:00",
-      "received_at": "2026-11-29T07:39:37.283468+00:00",
+      "error_code": "http_error",
+      "received_at": "2026-10-12T22:57:12.587449+00:00",
       "received_via": "official_download"
     },
     {
@@ -80,10 +83,11 @@
       "source_url": "https://www.carm.es/web/descarga?ARCHIVO=ADJCONPLAZASECUNDARIA-216302.pdf&ALIAS=ARCH&IDCONTENIDO=209314&RASTRO=c798$m3911,4036,24219",
       "kind": "award",
       "published_at": "2026-09-30",
-      "source_status": "fresh",
-      "attempted_at": "2026-11-29T07:39:37.283494+00:00",
+      "source_status": "cached",
+      "attempted_at": "2026-11-29T09:31:18.569989+00:00",
       "origin_checked_at": "2026-11-29T07:39:39.484591+00:00",
-      "received_at": "2026-11-29T07:39:39.484591+00:00",
+      "error_code": "time_limit",
+      "received_at": "2026-10-12T22:57:14.532064+00:00",
       "received_via": "official_download"
     }
   ],
@@ -93,7 +97,7 @@
       "source_url": "https://www.carm.es/web/descarga?ALIAS=ARCH&ARCHIVO=Resoluci%C3%B3n+Definitiva+listas+de+interinos+2026-2027.pdf&IDCONTENIDO=208095&IDTIPO=60&RASTRO=c77%24m22725%2C22759%2C4491%2C72314%2C4500%2C4092%2C75599",
       "sha256": "cbe8220877138bcf0c6f20e53354f976549737c16d2dbe18c90ebe523f11058a",
       "kind": "baseline",
-      "checked_at": "2026-11-29T07:39:28.603653+00:00",
+      "checked_at": "2026-11-29T09:29:06.413990+00:00",
       "incorporated": true
     },
     {
@@ -102,7 +106,6 @@
       "signed_at": "2026-07-28",
       "pages": 2,
       "source_url": "https://www.carm.es/web/descarga?ARCHIVO=Orden+complementaria+listas+definitivas+de+interinos+26_27+%28COPIA%29.pdf&ALIAS=ARCH&IDCONTENIDO=208249&IDTIPO=60&RASTRO=c%24m75599",
-      "checked_at": "2026-11-29T07:39:29.141988+00:00",
       "kind": "correction",
       "incorporated": true
     },
@@ -112,7 +115,7 @@
       "signed_at": "2026-08-04",
       "pages": 1,
       "source_url": "https://www.carm.es/web/descarga?ARCHIVO=Correcci%C3%B3n+errores+RESOLUCION+DEFINITIVA+LISTAS+INTERINO+%28COPIA%29.pdf&ALIAS=ARCH&IDCONTENIDO=208379&IDTIPO=60&RASTRO=c%24m75599",
-      "checked_at": "2026-11-29T07:39:30.983354+00:00",
+      "checked_at": "2026-11-29T09:30:04.311036+00:00",
       "kind": "correction",
       "incorporated": true
     }
@@ -130,7 +133,7 @@
       "bytes": 4057379,
       "signed_at": "2026-07-28",
       "published_at": "2026-07-28",
-      "checked_at": "2026-11-29T07:39:34.126391+00:00",
+      "checked_at": "2026-11-29T09:30:28.008864+00:00",
       "pages": 651,
       "baseline_row_count": 9207,
       "row_count": 9211,
@@ -873,7 +876,7 @@
           "bytes": 243631,
           "signed_at": "2026-09-09",
           "published_at": "2026-09-09",
-          "checked_at": "2026-11-29T07:39:35.082774+00:00",
+          "checked_at": "2026-10-04T10:54:08Z",
           "pages": 4,
           "page_inclusion_counts": [
             0,
@@ -972,7 +975,7 @@
       "source_url": "https://www.carm.es/web/descarga?ALIAS=ARCH&ARCHIVO=ADJCONPLAZASECUNDARIA-210732.pdf&IDCONTENIDO=209126&RASTRO=c77%24m22725%2C22759%2C4254",
       "sha256": "1b06bc4d1e55b615cfdb64acd12c28392385d0b13f941e83409608081e6aa2c1",
       "published_at": "2026-09-24",
-      "checked_at": "2026-11-29T07:39:37.283468+00:00",
+      "checked_at": "2026-10-02T20:06:59Z",
       "process_id": "3125",
       "pages": 25,
       "row_count": 147,
@@ -1271,7 +1274,7 @@
       "source_url": "https://www.carm.es/web/descarga?ARCHIVO=ADJCONPLAZASECUNDARIA-216302.pdf&ALIAS=ARCH&IDCONTENIDO=209314&RASTRO=c798$m3911,4036,24219",
       "sha256": "cd130841878cb2caa0443f34a9cf52ef0d3ddd79865100172b81c078cfc29067",
       "published_at": "2026-09-30",
-      "checked_at": "2026-11-29T07:39:39.484591+00:00",
+      "checked_at": "2026-10-04T09:32:49.444540+00:00",
       "process_id": "3133",
       "pages": 24,
       "parser_revision": "award-v3-affirmative-administrative-facts",
