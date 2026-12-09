@@ -20743,7 +20743,7 @@
       "trigger": "worker_cron",
       "request_id": "04b0e986ff994c399059f5a97c2c2254",
       "started_at": "2026-12-09T10:09:33.537000Z",
-      "ended_at": "2026-12-09T10:14:19.934Z",
+      "ended_at": "2026-12-09T10:14:19.934000Z",
       "scheduled_at": "2026-12-09T10:07:37Z",
       "clock_received_at": "2026-12-09T10:07:38.832000Z",
       "dispatch_at": "2026-12-09T10:07:41.270000Z",
@@ -20775,6 +20775,49 @@
           "started_at": "2026-12-09T10:14:19.589000Z",
           "ended_at": "2026-12-09T10:14:19.828000Z",
           "elapsed_seconds": 0.227,
+          "status": "success",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "run_id": "48279055369:1",
+      "code_sha": "4e66794c8bea9b4765fcefbc735a7d950f0984b4",
+      "trigger": "push",
+      "request_id": null,
+      "started_at": "2026-12-09T10:16:22.043000Z",
+      "ended_at": "2026-12-09T10:21:03.499Z",
+      "scheduled_at": null,
+      "clock_received_at": null,
+      "dispatch_at": null,
+      "elapsed_seconds": 281.456,
+      "status": "partial",
+      "phases": {
+        "inventory": {
+          "started_at": "2026-12-09T10:16:59.090000Z",
+          "ended_at": "2026-12-09T10:21:02.828000Z",
+          "elapsed_seconds": 243.725,
+          "status": "partial",
+          "exit_code": 3
+        },
+        "positions": {
+          "started_at": "2026-12-09T10:16:32.551000Z",
+          "ended_at": "2026-12-09T10:16:58.974000Z",
+          "elapsed_seconds": 26.41,
+          "status": "success",
+          "exit_code": 0
+        },
+        "vacancies": {
+          "started_at": "2026-12-09T10:16:22.577000Z",
+          "ended_at": "2026-12-09T10:16:32.412000Z",
+          "elapsed_seconds": 9.822,
+          "status": "partial",
+          "exit_code": 0
+        },
+        "build": {
+          "started_at": "2026-12-09T10:21:03.124000Z",
+          "ended_at": "2026-12-09T10:21:03.370000Z",
+          "elapsed_seconds": 0.233,
           "status": "success",
           "exit_code": 0
         }
