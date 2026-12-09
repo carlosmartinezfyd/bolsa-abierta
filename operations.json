@@ -8,52 +8,9 @@
   "retention": {
     "max_runs": 1024,
     "days": 30,
-    "discarded_runs": 473
+    "discarded_runs": 474
   },
   "runs": [
-    {
-      "run_id": "42618594470:1",
-      "code_sha": "506976751c8512e046ad85db4739018ddefa2648",
-      "trigger": "worker_cron",
-      "request_id": "d8d9a794457842d2b51fc38ea86788b8",
-      "started_at": "2026-11-09T12:38:37.199000Z",
-      "ended_at": "2026-11-09T12:43:23.830000Z",
-      "scheduled_at": "2026-11-09T12:37:37.688000Z",
-      "clock_received_at": "2026-11-09T12:37:38.238000Z",
-      "dispatch_at": "2026-11-09T12:37:40.698000Z",
-      "elapsed_seconds": 286.631,
-      "status": "failed",
-      "phases": {
-        "inventory": {
-          "started_at": "2026-11-09T12:39:24.529000Z",
-          "ended_at": "2026-11-09T12:43:23.301000Z",
-          "elapsed_seconds": 238.762,
-          "status": "partial",
-          "exit_code": 3
-        },
-        "positions": {
-          "started_at": "2026-11-09T12:39:05.477000Z",
-          "ended_at": "2026-11-09T12:39:24.432000Z",
-          "elapsed_seconds": 18.944,
-          "status": "success",
-          "exit_code": 0
-        },
-        "vacancies": {
-          "started_at": "2026-11-09T12:38:37.535000Z",
-          "ended_at": "2026-11-09T12:39:05.377000Z",
-          "elapsed_seconds": 27.832,
-          "status": "failed",
-          "exit_code": 1
-        },
-        "build": {
-          "started_at": "2026-11-09T12:43:23.569000Z",
-          "ended_at": "2026-11-09T12:43:23.734000Z",
-          "elapsed_seconds": 0.154,
-          "status": "success",
-          "exit_code": 0
-        }
-      }
-    },
     {
       "run_id": "42627144554:1",
       "code_sha": "506976751c8512e046ad85db4739018ddefa2648",
@@ -20786,7 +20743,7 @@
       "trigger": "worker_cron",
       "request_id": "3edef78f75ff46e98c43e1a0a906a47f",
       "started_at": "2026-12-09T12:09:13.317000Z",
-      "ended_at": "2026-12-09T12:13:57.139Z",
+      "ended_at": "2026-12-09T12:13:57.139000Z",
       "scheduled_at": "2026-12-09T12:07:37Z",
       "clock_received_at": "2026-12-09T12:07:38.445000Z",
       "dispatch_at": "2026-12-09T12:07:41.066000Z",
@@ -20818,6 +20775,49 @@
           "started_at": "2026-12-09T12:13:56.777000Z",
           "ended_at": "2026-12-09T12:13:57.026000Z",
           "elapsed_seconds": 0.236,
+          "status": "success",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "run_id": "48304689435:1",
+      "code_sha": "4e66794c8bea9b4765fcefbc735a7d950f0984b4",
+      "trigger": "schedule",
+      "request_id": null,
+      "started_at": "2026-12-09T12:45:52.141000Z",
+      "ended_at": "2026-12-09T12:50:42.993Z",
+      "scheduled_at": null,
+      "clock_received_at": null,
+      "dispatch_at": null,
+      "elapsed_seconds": 290.852,
+      "status": "partial",
+      "phases": {
+        "inventory": {
+          "started_at": "2026-12-09T12:46:39.402000Z",
+          "ended_at": "2026-12-09T12:50:42.381000Z",
+          "elapsed_seconds": 242.962,
+          "status": "partial",
+          "exit_code": 3
+        },
+        "positions": {
+          "started_at": "2026-12-09T12:46:05.390000Z",
+          "ended_at": "2026-12-09T12:46:39.288000Z",
+          "elapsed_seconds": 33.885,
+          "status": "success",
+          "exit_code": 0
+        },
+        "vacancies": {
+          "started_at": "2026-12-09T12:45:52.520000Z",
+          "ended_at": "2026-12-09T12:46:05.254000Z",
+          "elapsed_seconds": 12.72,
+          "status": "partial",
+          "exit_code": 0
+        },
+        "build": {
+          "started_at": "2026-12-09T12:50:42.654000Z",
+          "ended_at": "2026-12-09T12:50:42.891000Z",
+          "elapsed_seconds": 0.224,
           "status": "success",
           "exit_code": 0
         }
