@@ -17819,7 +17819,7 @@
       "trigger": "worker_cron",
       "request_id": "208689f71ce54907b6ebe60e9b4f6ca4",
       "started_at": "2026-12-18T20:38:51.420000Z",
-      "ended_at": "2026-12-18T20:43:31.889Z",
+      "ended_at": "2026-12-18T20:43:31.889000Z",
       "scheduled_at": "2026-12-18T20:37:37Z",
       "clock_received_at": "2026-12-18T20:37:37.856000Z",
       "dispatch_at": "2026-12-18T20:37:40.458000Z",
@@ -17851,6 +17851,49 @@
           "started_at": "2026-12-18T20:43:31.544000Z",
           "ended_at": "2026-12-18T20:43:31.792000Z",
           "elapsed_seconds": 0.238,
+          "status": "success",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "run_id": "50388656386:1",
+      "code_sha": "4e66794c8bea9b4765fcefbc735a7d950f0984b4",
+      "trigger": "schedule",
+      "request_id": null,
+      "started_at": "2026-12-18T21:09:14.543000Z",
+      "ended_at": "2026-12-18T21:13:53.060Z",
+      "scheduled_at": null,
+      "clock_received_at": null,
+      "dispatch_at": null,
+      "elapsed_seconds": 278.517,
+      "status": "partial",
+      "phases": {
+        "inventory": {
+          "started_at": "2026-12-18T21:09:48.082000Z",
+          "ended_at": "2026-12-18T21:13:52.278000Z",
+          "elapsed_seconds": 244.18,
+          "status": "partial",
+          "exit_code": 3
+        },
+        "positions": {
+          "started_at": "2026-12-18T21:09:15.334000Z",
+          "ended_at": "2026-12-18T21:09:47.949000Z",
+          "elapsed_seconds": 32.6,
+          "status": "success",
+          "exit_code": 0
+        },
+        "vacancies": {
+          "started_at": "2026-12-18T21:09:14.890000Z",
+          "ended_at": "2026-12-18T21:09:15.174000Z",
+          "elapsed_seconds": 0.268,
+          "status": "partial",
+          "exit_code": 0
+        },
+        "build": {
+          "started_at": "2026-12-18T21:13:52.649000Z",
+          "ended_at": "2026-12-18T21:13:52.940000Z",
+          "elapsed_seconds": 0.27,
           "status": "success",
           "exit_code": 0
         }
