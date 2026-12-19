@@ -17862,7 +17862,7 @@
       "trigger": "worker_cron",
       "request_id": "82ea271dcec24fbf9cd48501d1db5c6e",
       "started_at": "2026-12-19T19:39:24.873000Z",
-      "ended_at": "2026-12-19T19:44:06.244Z",
+      "ended_at": "2026-12-19T19:44:06.244000Z",
       "scheduled_at": "2026-12-19T19:37:37Z",
       "clock_received_at": "2026-12-19T19:37:37.856000Z",
       "dispatch_at": "2026-12-19T19:37:40.415000Z",
@@ -17894,6 +17894,49 @@
           "started_at": "2026-12-19T19:44:05.856000Z",
           "ended_at": "2026-12-19T19:44:06.119000Z",
           "elapsed_seconds": 0.251,
+          "status": "success",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "run_id": "50531940345:1",
+      "code_sha": "4e66794c8bea9b4765fcefbc735a7d950f0984b4",
+      "trigger": "schedule",
+      "request_id": null,
+      "started_at": "2026-12-19T19:50:36.318000Z",
+      "ended_at": "2026-12-19T19:55:19.183Z",
+      "scheduled_at": null,
+      "clock_received_at": null,
+      "dispatch_at": null,
+      "elapsed_seconds": 282.865,
+      "status": "failed",
+      "phases": {
+        "inventory": {
+          "started_at": "2026-12-19T19:51:14.797000Z",
+          "ended_at": "2026-12-19T19:55:18.558000Z",
+          "elapsed_seconds": 243.75,
+          "status": "failed",
+          "exit_code": 1
+        },
+        "positions": {
+          "started_at": "2026-12-19T19:50:37.091000Z",
+          "ended_at": "2026-12-19T19:51:14.690000Z",
+          "elapsed_seconds": 37.588,
+          "status": "success",
+          "exit_code": 0
+        },
+        "vacancies": {
+          "started_at": "2026-12-19T19:50:36.743000Z",
+          "ended_at": "2026-12-19T19:50:36.963000Z",
+          "elapsed_seconds": 0.208,
+          "status": "partial",
+          "exit_code": 0
+        },
+        "build": {
+          "started_at": "2026-12-19T19:55:18.822000Z",
+          "ended_at": "2026-12-19T19:55:19.064000Z",
+          "elapsed_seconds": 0.231,
           "status": "success",
           "exit_code": 0
         }
