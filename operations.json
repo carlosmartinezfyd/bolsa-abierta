@@ -17905,7 +17905,7 @@
       "trigger": "worker_cron",
       "request_id": "be348424faac4e568752ba7351d25394",
       "started_at": "2026-12-20T07:39:11.105000Z",
-      "ended_at": "2026-12-20T07:43:48.777Z",
+      "ended_at": "2026-12-20T07:43:48.777000Z",
       "scheduled_at": "2026-12-20T07:37:37Z",
       "clock_received_at": "2026-12-20T07:37:37.824000Z",
       "dispatch_at": "2026-12-20T07:37:40.106000Z",
@@ -17937,6 +17937,49 @@
           "started_at": "2026-12-20T07:43:48.263000Z",
           "ended_at": "2026-12-20T07:43:48.626000Z",
           "elapsed_seconds": 0.344,
+          "status": "success",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "run_id": "50599824918:1",
+      "code_sha": "4e66794c8bea9b4765fcefbc735a7d950f0984b4",
+      "trigger": "schedule",
+      "request_id": null,
+      "started_at": "2026-12-20T08:06:47.026000Z",
+      "ended_at": "2026-12-20T08:11:22.963Z",
+      "scheduled_at": null,
+      "clock_received_at": null,
+      "dispatch_at": null,
+      "elapsed_seconds": 275.937,
+      "status": "partial",
+      "phases": {
+        "inventory": {
+          "started_at": "2026-12-20T08:07:18.086000Z",
+          "ended_at": "2026-12-20T08:11:22.309000Z",
+          "elapsed_seconds": 244.213,
+          "status": "partial",
+          "exit_code": 3
+        },
+        "positions": {
+          "started_at": "2026-12-20T08:06:49.414000Z",
+          "ended_at": "2026-12-20T08:07:17.966000Z",
+          "elapsed_seconds": 28.542,
+          "status": "success",
+          "exit_code": 0
+        },
+        "vacancies": {
+          "started_at": "2026-12-20T08:06:47.159000Z",
+          "ended_at": "2026-12-20T08:06:49.282000Z",
+          "elapsed_seconds": 2.113,
+          "status": "partial",
+          "exit_code": 0
+        },
+        "build": {
+          "started_at": "2026-12-20T08:11:22.612000Z",
+          "ended_at": "2026-12-20T08:11:22.863000Z",
+          "elapsed_seconds": 0.241,
           "status": "success",
           "exit_code": 0
         }
