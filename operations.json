@@ -17991,7 +17991,7 @@
       "trigger": "worker_cron",
       "request_id": "fcc29b55e69f49db8dab0d1cacaaa551",
       "started_at": "2026-12-22T20:39:00.419000Z",
-      "ended_at": "2026-12-22T20:43:38.114Z",
+      "ended_at": "2026-12-22T20:43:38.114000Z",
       "scheduled_at": "2026-12-22T20:37:37Z",
       "clock_received_at": "2026-12-22T20:37:37.883000Z",
       "dispatch_at": "2026-12-22T20:37:40.027000Z",
@@ -18023,6 +18023,49 @@
           "started_at": "2026-12-22T20:43:37.735000Z",
           "ended_at": "2026-12-22T20:43:38Z",
           "elapsed_seconds": 0.252,
+          "status": "success",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "run_id": "51166506792:1",
+      "code_sha": "4e66794c8bea9b4765fcefbc735a7d950f0984b4",
+      "trigger": "schedule",
+      "request_id": null,
+      "started_at": "2026-12-22T20:52:05.241000Z",
+      "ended_at": "2026-12-22T20:56:48.191Z",
+      "scheduled_at": null,
+      "clock_received_at": null,
+      "dispatch_at": null,
+      "elapsed_seconds": 282.95,
+      "status": "partial",
+      "phases": {
+        "inventory": {
+          "started_at": "2026-12-22T20:52:42.948000Z",
+          "ended_at": "2026-12-22T20:56:47.303000Z",
+          "elapsed_seconds": 244.337,
+          "status": "partial",
+          "exit_code": 3
+        },
+        "positions": {
+          "started_at": "2026-12-22T20:52:09.516000Z",
+          "ended_at": "2026-12-22T20:52:42.789000Z",
+          "elapsed_seconds": 33.255,
+          "status": "success",
+          "exit_code": 0
+        },
+        "vacancies": {
+          "started_at": "2026-12-22T20:52:05.807000Z",
+          "ended_at": "2026-12-22T20:52:09.326000Z",
+          "elapsed_seconds": 3.502,
+          "status": "partial",
+          "exit_code": 0
+        },
+        "build": {
+          "started_at": "2026-12-22T20:56:47.690000Z",
+          "ended_at": "2026-12-22T20:56:48.044000Z",
+          "elapsed_seconds": 0.335,
           "status": "success",
           "exit_code": 0
         }
