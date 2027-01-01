@@ -18335,7 +18335,7 @@
       "trigger": "worker_cron",
       "request_id": "3ae4bccdff26481da56d1a5535bd2b76",
       "started_at": "2027-01-01T14:39:25.810000Z",
-      "ended_at": "2027-01-01T14:44:03.463Z",
+      "ended_at": "2027-01-01T14:44:03.463000Z",
       "scheduled_at": "2027-01-01T14:37:37Z",
       "clock_received_at": "2027-01-01T14:37:37.907000Z",
       "dispatch_at": "2027-01-01T14:37:43.078000Z",
@@ -18367,6 +18367,49 @@
           "started_at": "2027-01-01T14:44:02.956000Z",
           "ended_at": "2027-01-01T14:44:03.315000Z",
           "elapsed_seconds": 0.341,
+          "status": "success",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "run_id": "53167140671:1",
+      "code_sha": "4e66794c8bea9b4765fcefbc735a7d950f0984b4",
+      "trigger": "worker_cron",
+      "request_id": "802babada0a744e3a497643dd39066ed",
+      "started_at": "2027-01-01T16:38:55.056000Z",
+      "ended_at": "2027-01-01T16:43:36.203Z",
+      "scheduled_at": "2027-01-01T16:37:37Z",
+      "clock_received_at": "2027-01-01T16:37:37.853000Z",
+      "dispatch_at": "2027-01-01T16:37:40.447000Z",
+      "elapsed_seconds": 281.147,
+      "status": "partial",
+      "phases": {
+        "inventory": {
+          "started_at": "2027-01-01T16:39:32.522000Z",
+          "ended_at": "2027-01-01T16:43:35.532000Z",
+          "elapsed_seconds": 242.998,
+          "status": "partial",
+          "exit_code": 3
+        },
+        "positions": {
+          "started_at": "2027-01-01T16:39:01.326000Z",
+          "ended_at": "2027-01-01T16:39:32.403000Z",
+          "elapsed_seconds": 31.065,
+          "status": "success",
+          "exit_code": 0
+        },
+        "vacancies": {
+          "started_at": "2027-01-01T16:38:55.185000Z",
+          "ended_at": "2027-01-01T16:39:01.167000Z",
+          "elapsed_seconds": 5.971,
+          "status": "partial",
+          "exit_code": 0
+        },
+        "build": {
+          "started_at": "2027-01-01T16:43:35.848000Z",
+          "ended_at": "2027-01-01T16:43:36.099000Z",
+          "elapsed_seconds": 0.24,
           "status": "success",
           "exit_code": 0
         }
